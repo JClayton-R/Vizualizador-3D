@@ -1,20 +1,45 @@
+* { box-sizing: border-box}
+ :root {
+      --bg: #0b1020; --panel: #121a2d; --panel2: #18233a;
+      --line: #293653; --text: #edf3ff; --muted: #9aabc8;
+      --accent: #62a7ff; --accent2: #8b7cff;
+    }
  body {
-      margin: 0; min-height: 100vh; color: var(--text);
-      background: radial-gradient(circle at 55% 35%, #172542 0, var(--bg) 58%);
-      font-family: Inter, Segoe UI, Arial, sans-serif;
+  margin: 0; min-height: 100vh; color: var(--text);
+  background: radial-gradient(circle at 55% 35%, #172542 0, var(--bg) 58%);
+  font-family: Inter, Segoe UI, Arial, sans-serif;
     }
-header {
-      height: 66px; display: flex; align-items: center; justify-content: space-between;
-      padding: 0 24px; border-bottom: 1px solid var(--line);
-      background: rgba(11,16,32,.88); position: relative; z-index: 2;
+header 
+{
+  height: 66px; display: flex; align-items: center; justify-content: space-between;
+  padding: 0 24px; border-bottom: 1px solid var(--line);
+  background: rgba(11,16,32,.88); position: relative; z-index: 2;
     }
-     main { display:grid; grid-template-columns: 310px minmax(0,1fr); min-height:calc(100vh - 66px); }
-     aside {
-      background:rgba(18,26,45,.94); border-right:1px solid var(--line);
-      padding:18px; overflow-y:auto; max-height:calc(100vh - 66px);
-    }label { display:block; color:#cbd7ec; font-size:12px; margin:11px 0 6px; }
-    select, input[type="number"] { width:100%; outline:none; }
-    input[type="color"] {
-      width:100%; height:37px; border:1px solid var(--line);
-      border-radius:8px; background:var(--panel2); padding:3px;
+main 
+{ display:grid; grid-template-columns: 310px minmax(0,1fr); min-height:calc(100vh - 66px); }
+aside 
+{
+  background:rgba(18,26,45,.94); border-right:1px solid var(--line);
+  padding:18px; overflow-y:auto; max-height:calc(100vh - 66px);
+}
+label 
+{ display:block; color:#cbd7ec; font-size:12px; margin:11px 0 6px; }
+select, input[type="number"] 
+{ width:100%; outline:none; }
+input[type="color"]
+ {
+  width:100%; height:37px; border:1px solid var(--line);
+  border-radius:8px; background:var(--panel2); padding:3px;
     }
+.brand small 
+{ display:block; color:var(--muted); font-size:11px; font-weight:500; margin-top:2px; }
+.header-right 
+{ color:var(--muted); font-size:12px; }
+.brand 
+{ display:flex; align-items:center; gap:12px; font-weight:800; letter-spacing:.4px; }
+.logo
+ {
+  width: 34px; height:34px; border-radius:10px; display:grid; place-items:center;
+  background: linear-gradient(135deg,var(--accent),var(--accent2)); color:#081326;
+  font-size:20px;
+  }
