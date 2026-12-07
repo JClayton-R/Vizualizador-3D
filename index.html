@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vizualizador 3D</title>
+    <link rel="stylesheet" href="style.css">
+
+ <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+      }
+    }
+ </script>
+</head>
+<body>
+    <header>
+  <div class="brand"><div class="logo">◇</div><div>Geo3D<small>Laboratório interativo de computação gráfica</small></div></div>
+  <div class="header-right">Projeto prático • Fundamentos de Computação Gráfica</div>
+</header>
+<main>
+  <aside>
+    <div class="section">
+      <h2>01 — Objeto geométrico</h2>
+      <label for="shape">Escolha o objeto</label>
+      <select id="shape">
+        <option value="box">Cubo</option>
+        <option value="sphere">Esfera</option>
+        <option value="cylinder">Cilindro</option>
+        <option value="cone">Cone</option>
+        <option value="torus">Torus</option>
+        <option value="pyramid">Pirâmide</option>
+      </select>
+      <label for="color">Cor do objeto</label>
+      <input type="color" id="color" value="#4d9cff">
+      <label for="material">Modo de visualização</label>
+      <select id="material">
+        <option value="solid">Sólido</option>
+        <option value="wireframe">Wireframe (arestas)</option>
+      </select>
+    </div>
+</body>
+</html>
