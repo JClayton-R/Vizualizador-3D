@@ -43,3 +43,18 @@ input[type="color"]
   background: linear-gradient(135deg,var(--accent),var(--accent2)); color:#081326;
   font-size:20px;
   }
+button 
+{ cursor:pointer; transition:.15s; }
+.section 
+{ margin-bottom:20px; }
+    .section h2 
+    {
+      font-size:11px; color:#91a6ca; text-transform:uppercase; letter-spacing:1.2px;
+      margin:0 0 11px; font-weight:800;
+    }
+.divider 
+{ border:0; border-top:1px solid var(--line); margin:17px 0; }
+.range-line 
+{ display:flex; justify-content:space-between; color:var(--muted); font-size:11px; }
+.full 
+{ width:100%; }
