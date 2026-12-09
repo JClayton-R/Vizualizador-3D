@@ -64,6 +64,54 @@
       <button id="resetTransform" class="full" style="margin-top:12px">↺ Restaurar transformações</button>
     </div>
     
+    <hr class="divider">
+    <div class="section">
+      <h2>03 — Iluminação</h2>
+      <label>Intensidade da luz <span id="lightv" class="range-line">2.0</span></label>
+      <input id="light" type="range" min="0" max="5" step=".1" value="2">
+      <label>Posição da luz — X <span id="lxv" class="range-line">4</span></label>
+      <input id="lx" type="range" min="-8" max="8" step=".5" value="4">
+      <label>Posição da luz — Y <span id="lyv" class="range-line">6</span></label>
+      <input id="ly" type="range" min="-2" max="10" step=".5" value="6">
+      <label>Posição da luz — Z <span id="lzv" class="range-line">4</span></label>
+      <input id="lz" type="range" min="-8" max="8" step=".5" value="4">
+    </div>
+ <hr class="divider">
+    <div class="section">
+      <h2>04 — Ambiente</h2>
+      <label class="checkrow"><input type="checkbox" id="grid" checked> Exibir grade</label>
+      <label class="checkrow"><input type="checkbox" id="axes" checked> Exibir eixos X, Y e Z</label>
+      <label class="checkrow"><input type="checkbox" id="autoRotate"> Rotação automática</label>
+      <div class="axis">
+        <span><b style="background:#ff6565"></b>X</span>
+        <span><b style="background:#75dc91"></b>Y</span>
+        <span><b style="background:#68aaff"></b>Z</span>
+      </div>
+    </div>
+    <button id="resetAll" class="primary full">Reiniciar visualizador</button>
+  </aside>
+
+  <section class="workspace">
+    <div class="toolbar">
+      <div class="toolgroup">
+        <button id="front">Vista frontal</button>
+        <button id="top">Vista superior</button>
+        <button id="iso">Vista isométrica</button>
+      </div>
+      <div class="toolgroup">
+        <button id="pause">Ⅱ Pausar</button>
+      </div>
+    </div>
+    <div class="object-tag">Objeto atual: <strong id="objectName">Cubo</strong> <span class="status">● renderizando</span></div>
+    <div id="scene"></div>
+    <div class="hint"><strong>Controles da câmera</strong><br>
+      Arraste com o botão esquerdo: girar a câmera<br>
+      Role a roda do mouse: aproximar / afastar<br>
+      Botão direito: deslocar a câmera
+    </div>
+  </section>
+</main>
+
     <script type="module" src="script.js"></script>
 </body>
 </html>
